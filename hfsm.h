@@ -1,16 +1,3 @@
-/*********************************************************************
-* @file HFSM.h
-* @brief 有限层次状态机(Hierarchical Finite State Machine)的头文件
-
-* @author Patar.Feng@quectel.com
-* @date 2025-06-22
-*
-* @copyright Copyright (c) 2023 Quectel Wireless Solution, Co., Ltd.
-* All Rights Reserved. Quectel Wireless Solution Proprietary and Confidential.
-*
-* @par EDIT HISTORY FOR MODULE
-
-**********************************************************************/
 
 #ifndef __HFSM_H
 #define __HFSM_H
